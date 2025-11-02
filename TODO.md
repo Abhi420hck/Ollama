@@ -1,0 +1,2 @@
+- [x] Update frontend/Components/Thread/Threads.css: Set height to 100vh and add background: black to match app's black background.
+- [x] Update frontend/Components/DownNav/Nav.css: Change .dock-panel position from absolute to fixed, and set background-color to black for consistency.
